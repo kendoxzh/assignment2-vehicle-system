@@ -20,7 +20,7 @@ public abstract class Vehicle {
         this.driver = driver;
     }
 
-    public Driver gerDriver(){
+    public Driver getDriver(){
         return driver;
     }
 
